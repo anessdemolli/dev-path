@@ -1,0 +1,2 @@
+cd "C:\Users\anesd\Desktop\webprishtina\roadmap-next"
+npm run dev
